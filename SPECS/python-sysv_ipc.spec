@@ -4,7 +4,7 @@
 semaphores, shared memory and message queues on systems that support them.
 
 Name:           python-%{srcname}
-Version:        1.0.1
+Version:        1.1.0
 Release:        2%{?dist}
 Summary:        %{sum}
 License:        GPLv3+
@@ -53,6 +53,15 @@ chmod -x demos/*/*.{py,sh}
 %doc demos
 
 %changelog
+* Fri Jul 23 2021 Fedora Release Engineering <releng@fedoraproject.org> - 1.1.0-2
+- Rebuilt for https://fedoraproject.org/wiki/Fedora_35_Mass_Rebuild
+
+* Sun Jul 18 2021 Francisco Javier Tsao santín <tsao@disroot.org> - 1.1.0-1
+- Updated to 1.1.0 version
+
+* Fri Jun 04 2021 Python Maint <python-maint@redhat.com> - 1.0.1-3
+- Rebuilt for Python 3.10
+
 * Wed Jan 27 2021 Fedora Release Engineering <releng@fedoraproject.org> - 1.0.1-2
 - Rebuilt for https://fedoraproject.org/wiki/Fedora_34_Mass_Rebuild
 
